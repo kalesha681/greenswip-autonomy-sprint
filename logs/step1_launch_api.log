@@ -1,0 +1,3 @@
+(*, argv: Optional[Iterable[str]] = None, noninteractive: bool = False, debug: bool = False) -> None
+(self, launch_description: launch.launch_description.LaunchDescription) -> None
+exit=0

@@ -1,0 +1,3 @@
+(*, args: Optional[List[str]] = None, context: rclpy.context.Context = None, domain_id: Optional[int] = None, signal_handler_options: Optional[rclpy._rclpy_pybind11.SignalHandlerOptions] = None) -> None
+{'ALL': <SignalHandlerOptions.ALL: 3>, 'NO': <SignalHandlerOptions.NO: 0>, 'SIGINT': <SignalHandlerOptions.SIGINT: 1>, 'SIGTERM': <SignalHandlerOptions.SIGTERM: 2>}
+exit=0

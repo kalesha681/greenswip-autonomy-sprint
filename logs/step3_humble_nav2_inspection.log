@@ -1,0 +1,63 @@
+$ ros2 pkg prefix nav2_regulated_pure_pursuit_controller
+/opt/ros/humble
+
+$ ros2 pkg prefix nav2_smac_planner
+/opt/ros/humble
+
+$ rg RPP parameters in Humble share
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_1.yaml:33:    transform_tolerance: 1.0
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_1.yaml:160:      transform_tolerance: 0.2
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_1.yaml:278:    transform_tolerance: 0.1
+/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml:33:    transform_tolerance: 1.0
+/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml:166:      transform_tolerance: 0.2
+/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml:315:    transform_tolerance: 0.1
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_all.yaml:32:    transform_tolerance: 1.0
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_all.yaml:167:      transform_tolerance: 0.2
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_all.yaml:318:    transform_tolerance: 0.1
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_2.yaml:33:    transform_tolerance: 1.0
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_2.yaml:160:      transform_tolerance: 0.2
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_2.yaml:277:    transform_tolerance: 0.1
+
+$ rg Smac parameters in Humble share
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_1.yaml:33:    transform_tolerance: 1.0
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_1.yaml:58:      - nav2_smooth_path_action_bt_node
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_1.yaml:131:      xy_goal_tolerance: 0.25
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_1.yaml:132:      yaw_goal_tolerance: 0.25
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_1.yaml:160:      transform_tolerance: 0.2
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_1.yaml:254:      tolerance: 0.5
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_1.yaml:256:      allow_unknown: true
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_1.yaml:278:    transform_tolerance: 0.1
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_all.yaml:32:    transform_tolerance: 1.0
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_all.yaml:61:      - nav2_smooth_path_action_bt_node
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_all.yaml:120:    failure_tolerance: 0.3
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_all.yaml:133:    #  xy_goal_tolerance: 0.25
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_all.yaml:134:    #  yaw_goal_tolerance: 0.25
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_all.yaml:139:      xy_goal_tolerance: 0.25
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_all.yaml:140:      yaw_goal_tolerance: 0.25
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_all.yaml:167:      transform_tolerance: 0.2
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_all.yaml:168:      xy_goal_tolerance: 0.25
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_all.yaml:284:      tolerance: 0.5
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_all.yaml:286:      allow_unknown: true
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_all.yaml:293:      tolerance: 1.0e-10
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_all.yaml:318:    transform_tolerance: 0.1
+/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml:33:    transform_tolerance: 1.0
+/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml:58:      - nav2_smooth_path_action_bt_node
+/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml:119:    failure_tolerance: 0.3
+/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml:132:    #  xy_goal_tolerance: 0.25
+/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml:133:    #  yaw_goal_tolerance: 0.25
+/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml:138:      xy_goal_tolerance: 0.25
+/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml:139:      yaw_goal_tolerance: 0.25
+/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml:166:      transform_tolerance: 0.2
+/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml:167:      xy_goal_tolerance: 0.25
+/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml:283:      tolerance: 0.5
+/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml:285:      allow_unknown: true
+/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml:293:      tolerance: 1.0e-10
+/opt/ros/humble/share/nav2_bringup/params/nav2_params.yaml:315:    transform_tolerance: 0.1
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_2.yaml:33:    transform_tolerance: 1.0
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_2.yaml:58:      - nav2_smooth_path_action_bt_node
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_2.yaml:131:      xy_goal_tolerance: 0.25
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_2.yaml:132:      yaw_goal_tolerance: 0.25
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_2.yaml:160:      transform_tolerance: 0.2
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_2.yaml:253:      tolerance: 0.5
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_2.yaml:255:      allow_unknown: true
+/opt/ros/humble/share/nav2_bringup/params/nav2_multirobot_params_2.yaml:277:    transform_tolerance: 0.1

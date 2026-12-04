@@ -1,0 +1,149 @@
+robot-localization package version:
+ros-humble-robot-localization	3.5.5-1jammy.20261110.114902
+
+--- Installed ekf.yaml frequency and timeout docs ---
+     1	### ekf config file ###
+     2	ekf_filter_node:
+     3	    ros__parameters:
+     4	# The frequency, in Hz, at which the filter will output a position estimate. Note that the filter will not begin
+     5	# computation until it receives at least one message from one of the inputs. It will then run continuously at the
+     6	# frequency specified here, regardless of whether it receives more measurements. Defaults to 30 if unspecified.
+     7	        frequency: 30.0
+     8	
+     9	# The period, in seconds, after which we consider a sensor to have timed out. In this event, we carry out a predict
+    10	# cycle on the EKF without correcting it. This parameter can be thought of as the minimum frequency with which the
+    11	# filter will generate new output. Defaults to 1 / frequency if not specified.
+    12	        sensor_timeout: 0.1
+    13	
+    14	# ekf_localization_node and ukf_localization_node both use a 3D omnidirectional motion model. If this parameter is
+    15	# set to true, no 3D information will be used in your state estimate. Use this if you are operating in a planar
+    16	# environment and want to ignore the effect of small variations in the ground plane that might otherwise be detected
+    17	# by, for example, an IMU. Defaults to false if unspecified.
+
+--- Source periodic timer and timeout prediction ---
+  2015	    accel_pub_ =
+  2016	      this->create_publisher<geometry_msgs::msg::AccelWithCovarianceStamped>(
+  2017	      "accel/filtered", rclcpp::QoS(10), publisher_options);
+  2018	  }
+  2019	
+  2020	  const std::chrono::duration<double> timespan{1.0 / frequency_};
+  2021	  timer_ = rclcpp::GenericTimer<rclcpp::VoidCallbackType>::make_shared(
+  2022	    this->get_clock(), std::chrono::duration_cast<std::chrono::nanoseconds>(timespan),
+  2023	    std::bind(&RosFilter<T>::periodicUpdate, this), this->get_node_base_interface()->get_context());
+  2024	  this->get_node_timers_interface()->add_timer(timer_, nullptr);
+  2025	}
+  2026	
+  2027	template<typename T>
+  2035	      enable_filter_srv_->get_service_name());
+  2036	    return;
+  2037	  }
+  2038	
+  2039	  rclcpp::Time cur_time = this->now();
+  2040	
+  2041	  if (toggled_on_) {
+  2042	    // Now we'll integrate any measurements we've received
+  2043	    integrateMeasurements(cur_time);
+  2044	  } else {
+  2045	    // Clear out measurements since we're not currently processing new entries
+  2046	    clearMeasurementQueue();
+  2047	
+  2048	    // Reset last measurement time so we don't get a large time delta on toggle
+  2049	    if (filter_.getInitializedStatus()) {
+  2050	      filter_.setLastMeasurementTime(this->now());
+  2051	    }
+  2052	  }
+  2053	
+  2054	  // Get latest state and publish it
+  2055	  auto filtered_position = std::make_unique<nav_msgs::msg::Odometry>();
+  2072	      filtered_position->pose.pose.position.z;
+  2073	    world_base_link_trans_msg_.transform.rotation =
+  2074	      filtered_position->pose.pose.orientation;
+  2075	
+  2076	    // The filtered_position is the message containing the state and covariances:
+  2077	    // nav_msgs Odometry
+  2078	    if (!validateFilterOutput(filtered_position.get())) {
+  2079	      RCLCPP_ERROR(
+  2080	        this->get_logger(),
+  2081	        "Critical Error, NaNs were detected in the output state of the filter. "
+  2082	        "This was likely due to poorly coniditioned process, noise, or sensor "
+  2083	        "covariances.");
+  2084	    }
+  2085	
+  2086	    // If we're trying to publish with the same time stamp, it means that we had a measurement get
+  2087	    // inserted into the filter history, and our state estimate was updated after it was already
+  2088	    // published. As of ROS Noetic, TF2 will issue warnings whenever this occurs, so we make this
+  2089	    // behavior optional. Just for safety, we also check for the condition where the last published
+  2090	    // stamp is *later* than this stamp. This should never happen, but we should handle the case
+  2091	    // anyway.
+  2092	    corrected_data = (!permit_corrected_publication_ &&
+  2093	      last_published_stamp_ >= filtered_position->header.stamp);
+  2094	
+  2095	    // If the world_frame_id_ is the odom_frame_id_ frame, then we can just
+  2096	    // send the transform. If the world_frame_id_ is the map_frame_id_ frame,
+  2097	    // we'll have some work to do.
+  2098	    if (publish_transform_ && !corrected_data) {
+  2199	  // Clear out expired history data
+  2200	  if (smooth_lagged_data_) {
+  2201	    clearExpiredHistory(filter_.getLastMeasurementTime() - history_length_);
+  2202	  }
+  2203	
+  2204	  // Warn the user if the update took too long
+  2205	  const double loop_elapsed = (this->now() - cur_time).seconds();
+  2206	  if (loop_elapsed > 1. / frequency_) {
+  2207	    std::cerr <<
+  2208	      "Failed to meet update rate! Took " << std::setprecision(20) <<
+  2209	      loop_elapsed << "seconds. Try decreasing the rate, limiting "
+  2210	      "sensor output frequency, or limiting the number of sensors.\n";
+  2211	  }
+  2212	}
+
+--- Source per-input defaults ---
+  1109	
+  1110	    if (more_params) {
+  1111	      // Determine if we want to integrate this sensor differentially
+  1112	      bool differential = this->declare_parameter(
+  1113	        odom_topic_name + std::string("_differential"),
+  1114	        false);
+  1115	
+  1116	      // Determine if we want to integrate this sensor relatively
+  1117	      bool relative = this->declare_parameter(odom_topic_name + std::string("_relative"), false);
+  1118	
+  1119	      if (relative && differential) {
+  1138	
+  1139	      // Set optional custom queue size
+  1140	      int queue_size = this->declare_parameter(
+  1141	        odom_topic_name +
+  1142	        std::string("_queue_size"), 10);
+  1143	
+  1144	      // Now pull in its boolean update vector configuration. Create separate
+  1145	      // vectors for pose and twist data, and then zero out the opposite values
+  1146	      // in each vector (no pose data in the twist update vector and
+  1458	    if (more_params) {
+  1459	      bool differential = this->declare_parameter(
+  1460	        imu_topic_name + std::string("_differential"),
+  1461	        false);
+  1462	
+  1463	      // Determine if we want to integrate this sensor relatively
+  1464	      bool relative = this->declare_parameter(imu_topic_name + std::string("_relative"), false);
+  1465	
+  1466	      if (relative && differential) {
+  1467	        std::cerr << "Both " << imu_topic_name << "_differential" <<
+  1468	          " and " << imu_topic_name <<
+  1469	          "_relative were set to true. Using differential mode.\n";
+  1470	
+  1490	        std::string("_linear_acceleration_rejection_threshold"),
+  1491	        std::numeric_limits<double>::max());
+  1492	
+  1493	      bool remove_grav_acc = this->declare_parameter(
+  1494	        imu_topic_name +
+  1495	        "_remove_gravitational_acceleration",
+  1496	        false);
+  1497	      remove_gravitational_acceleration_[imu_topic_name + "_acceleration"] =
+  1498	        remove_grav_acc;
+  1499	
+  1500	      // Set optional custom queue size
+  1501	      int queue_size = this->declare_parameter(
+  1502	        imu_topic_name +
+  1503	        std::string("_queue_size"), 10);
+  1504	
+  1505	      // Now pull in its boolean update vector configuration and differential

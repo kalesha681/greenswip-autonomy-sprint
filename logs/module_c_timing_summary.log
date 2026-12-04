@@ -1,0 +1,19 @@
+Original mock server:
+accepted_ros_time=1796388367.464101076
+pause_cli_start_ros_epoch=1796388370.532480
+accepted_to_pause_cli_start=3.068s
+client_pause_callback_ros_time=1796388371.798471451
+client_callback_to_last_waypoint=3.210s
+accepted_to_last_waypoint=7.545s
+GOAL CANCELED log: absent
+[INFO] [1796388375.014952606] [basic_navigator]: TaskResult: SUCCEEDED
+
+Separate multithreaded proposal:
+accepted_ros_time=1796388507.298392534
+pause_cli_start_ros_epoch=1796388510.348490
+accepted_to_pause_cli_start=3.050s
+client_pause_callback_ros_time=1796388511.836648464
+[WARN] [1796388511.841214371] [mock_nav2_server]: GOAL CANCELED — RECOVERY TRIGGERED!
+client_callback_to_server_cancel_log=0.005s
+[INFO] [1796388511.938410248] [basic_navigator]: TaskResult: CANCELED
+client_callback_to_result=0.102s

@@ -1,0 +1,11 @@
+accepted_seen=True
+client_exit=0
+server_exit=0
+tf_exit=-15
+pause_pub_exit=0
+accepted_ros_time=1796388507.298392534
+pause_cli_start_ros_epoch=1796388510.348490
+accepted_to_pause_cli_start=3.050s
+client_pause_callback_ros_time=1796388511.836648464
+client_callback_to_GOAL_CANCELED=0.005s
+client_callback_to_TaskResult_CANCELED=0.102s

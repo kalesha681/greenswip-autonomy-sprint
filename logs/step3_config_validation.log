@@ -1,0 +1,5 @@
+nav2_params_snippet.yaml: parsed
+nav2_commander_task.py: parsed
+launch/module_c.launch.py: parsed
+rviz/module_c.rviz: parsed
+exit=0

@@ -1,0 +1,243 @@
+$ ros2 pkg prefix robot_localization
+/opt/ros/humble
+
+$ find /opt/ros/humble/share/robot_localization -maxdepth 2 -type f
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag2.launch.py
+/opt/ros/humble/share/robot_localization/test/test2.bag
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag3.yaml
+/opt/ros/humble/share/robot_localization/test/test_robot_localization_estimator.cpp
+/opt/ros/humble/share/robot_localization/test/test_localization_node_bag_pose_tester.cpp
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag2.yaml
+/opt/ros/humble/share/robot_localization/test/test_ros_robot_localization_listener.cpp
+/opt/ros/humble/share/robot_localization/test/test_filter_base_diagnostics_timestamps.launch.py
+/opt/ros/humble/share/robot_localization/test/test_navsat_conversions.cpp
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag2.sh
+/opt/ros/humble/share/robot_localization/test/test_ros_robot_localization_listener_publisher.cpp
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_interfaces.cpp
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_interfaces.launch.py
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag1.launch.py
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag1.sh
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_interfaces.yaml
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag3.sh
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag2.launch.py
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag1.yaml
+/opt/ros/humble/share/robot_localization/test/test1.bag
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_interfaces.launch.py
+/opt/ros/humble/share/robot_localization/test/test_filter_base_diagnostics_timestamps.cpp
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag3.launch.py
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag3.launch.py
+/opt/ros/humble/share/robot_localization/test/test_robot_localization_estimator.launch.py
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag3.sh
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag1.sh
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_interfaces.yaml
+/opt/ros/humble/share/robot_localization/test/test3.bag
+/opt/ros/humble/share/robot_localization/test/test_ukf.cpp
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag1.launch.py
+/opt/ros/humble/share/robot_localization/test/test_ros_robot_localization_listener.launch.py
+/opt/ros/humble/share/robot_localization/test/test_filter_base_diagnostics_timestamps.yaml
+/opt/ros/humble/share/robot_localization/test/test_filter_base.cpp
+/opt/ros/humble/share/robot_localization/test/test_ros_robot_localization_listener.yaml
+/opt/ros/humble/share/robot_localization/test/test_ekf.cpp
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag1.yaml
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag2.yaml
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag3.yaml
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_interfaces.cpp
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag2.sh
+/opt/ros/humble/share/robot_localization/cmake/export_robot_localization__rosidl_typesupport_fastrtps_cExport.cmake
+/opt/ros/humble/share/robot_localization/cmake/robot_localizationConfig.cmake
+/opt/ros/humble/share/robot_localization/cmake/robot_localization__rosidl_typesupport_cppExport-none.cmake
+/opt/ros/humble/share/robot_localization/cmake/ament_cmake_export_libraries-extras.cmake
+/opt/ros/humble/share/robot_localization/cmake/export_robot_localization__rosidl_generator_cppExport.cmake
+/opt/ros/humble/share/robot_localization/cmake/robot_localization__rosidl_typesupport_introspection_cppExport-none.cmake
+/opt/ros/humble/share/robot_localization/cmake/export_robot_localization__rosidl_typesupport_fastrtps_cppExport.cmake
+/opt/ros/humble/share/robot_localization/cmake/export_robot_localization__rosidl_typesupport_fastrtps_cppExport-none.cmake
+/opt/ros/humble/share/robot_localization/cmake/robot_localization__rosidl_typesupport_cExport.cmake
+/opt/ros/humble/share/robot_localization/cmake/ament_cmake_export_include_directories-extras.cmake
+/opt/ros/humble/share/robot_localization/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+/opt/ros/humble/share/robot_localization/cmake/rosidl_cmake-extras.cmake
+/opt/ros/humble/share/robot_localization/cmake/ament_cmake_export_dependencies-extras.cmake
+/opt/ros/humble/share/robot_localization/cmake/ament_cmake_export_targets-extras.cmake
+/opt/ros/humble/share/robot_localization/cmake/robot_localization__rosidl_typesupport_cExport-none.cmake
+/opt/ros/humble/share/robot_localization/cmake/export_robot_localization__rosidl_generator_pyExport-none.cmake
+/opt/ros/humble/share/robot_localization/cmake/export_robot_localization__rosidl_generator_pyExport.cmake
+/opt/ros/humble/share/robot_localization/cmake/robot_localization__rosidl_typesupport_introspection_cExport-none.cmake
+/opt/ros/humble/share/robot_localization/cmake/export_robot_localization__rosidl_generator_cExport.cmake
+/opt/ros/humble/share/robot_localization/cmake/robot_localization__rosidl_typesupport_introspection_cppExport.cmake
+/opt/ros/humble/share/robot_localization/cmake/robot_localizationConfig-version.cmake
+/opt/ros/humble/share/robot_localization/cmake/robot_localization__rosidl_typesupport_cppExport.cmake
+/opt/ros/humble/share/robot_localization/cmake/export_robot_localization__rosidl_typesupport_fastrtps_cExport-none.cmake
+/opt/ros/humble/share/robot_localization/cmake/rosidl_cmake_aggregate_target-extras.cmake
+/opt/ros/humble/share/robot_localization/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+/opt/ros/humble/share/robot_localization/cmake/export_robot_localization__rosidl_generator_cExport-none.cmake
+/opt/ros/humble/share/robot_localization/cmake/robot_localization__rosidl_typesupport_introspection_cExport.cmake
+/opt/ros/humble/share/robot_localization/local_setup.zsh
+/opt/ros/humble/share/robot_localization/srv/ToggleFilterProcessing.idl
+/opt/ros/humble/share/robot_localization/srv/ToLLArr.idl
+/opt/ros/humble/share/robot_localization/srv/ToLLArr.srv
+/opt/ros/humble/share/robot_localization/srv/ToLLArr_Request.msg
+/opt/ros/humble/share/robot_localization/srv/SetPose_Request.msg
+/opt/ros/humble/share/robot_localization/srv/ToLL.srv
+/opt/ros/humble/share/robot_localization/srv/FromLL_Response.msg
+/opt/ros/humble/share/robot_localization/srv/FromLLArr.idl
+/opt/ros/humble/share/robot_localization/srv/GetState.idl
+/opt/ros/humble/share/robot_localization/srv/ToLL.idl
+/opt/ros/humble/share/robot_localization/srv/FromLLArr_Response.msg
+/opt/ros/humble/share/robot_localization/srv/GetState_Request.msg
+/opt/ros/humble/share/robot_localization/srv/SetPose.srv
+/opt/ros/humble/share/robot_localization/srv/FromLLArr_Request.msg
+/opt/ros/humble/share/robot_localization/srv/SetPose_Response.msg
+/opt/ros/humble/share/robot_localization/srv/ToLL_Request.msg
+/opt/ros/humble/share/robot_localization/srv/SetDatum.srv
+/opt/ros/humble/share/robot_localization/srv/GetState.srv
+/opt/ros/humble/share/robot_localization/srv/SetDatum.idl
+/opt/ros/humble/share/robot_localization/srv/ToggleFilterProcessing_Request.msg
+/opt/ros/humble/share/robot_localization/srv/FromLL.srv
+/opt/ros/humble/share/robot_localization/srv/FromLLArr.srv
+/opt/ros/humble/share/robot_localization/srv/ToLLArr_Response.msg
+/opt/ros/humble/share/robot_localization/srv/GetState_Response.msg
+/opt/ros/humble/share/robot_localization/srv/SetPose.idl
+/opt/ros/humble/share/robot_localization/srv/ToLL_Response.msg
+/opt/ros/humble/share/robot_localization/srv/ToggleFilterProcessing_Response.msg
+/opt/ros/humble/share/robot_localization/srv/SetDatum_Request.msg
+/opt/ros/humble/share/robot_localization/srv/ToggleFilterProcessing.srv
+/opt/ros/humble/share/robot_localization/srv/FromLL.idl
+/opt/ros/humble/share/robot_localization/srv/SetDatum_Response.msg
+/opt/ros/humble/share/robot_localization/srv/FromLL_Request.msg
+/opt/ros/humble/share/robot_localization/launch/ekf.launch.py
+/opt/ros/humble/share/robot_localization/launch/navsat_transform.launch.py
+/opt/ros/humble/share/robot_localization/launch/ukf.launch.py
+/opt/ros/humble/share/robot_localization/launch/dual_ekf_navsat_example.launch.py
+/opt/ros/humble/share/robot_localization/local_setup.sh
+/opt/ros/humble/share/robot_localization/rust/build.rs
+/opt/ros/humble/share/robot_localization/rust/Cargo.toml
+/opt/ros/humble/share/robot_localization/package.dsv
+/opt/ros/humble/share/robot_localization/local_setup.bash
+/opt/ros/humble/share/robot_localization/package.xml
+/opt/ros/humble/share/robot_localization/environment/ament_prefix_path.sh
+/opt/ros/humble/share/robot_localization/environment/path.sh
+/opt/ros/humble/share/robot_localization/environment/ament_prefix_path.dsv
+/opt/ros/humble/share/robot_localization/environment/library_path.dsv
+/opt/ros/humble/share/robot_localization/environment/library_path.sh
+/opt/ros/humble/share/robot_localization/environment/path.dsv
+/opt/ros/humble/share/robot_localization/environment/pythonpath.sh
+/opt/ros/humble/share/robot_localization/environment/pythonpath.dsv
+/opt/ros/humble/share/robot_localization/local_setup.dsv
+/opt/ros/humble/share/robot_localization/params/ekf.yaml
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml
+/opt/ros/humble/share/robot_localization/params/ukf.yaml
+/opt/ros/humble/share/robot_localization/params/navsat_transform.yaml
+
+$ grep -R -n -E "sensor_timeout|odom[0-9]?_queue_size|imu[0-9]?_remove_gravitational_acceleration|differential|relative" /opt/ros/humble/share/robot_localization 2>/dev/null
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag3.yaml:8:        sensor_timeout: 0.1
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag3.yaml:20:        odom0_relative: false
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag3.yaml:26:        odom0_queue_size: 10
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag3.yaml:28:        imu0_remove_gravitational_acceleration: true
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag2.yaml:8:        sensor_timeout: 0.1
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag2.yaml:20:        odom0_relative: false
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag2.yaml:26:        odom0_queue_size: 10
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag2.yaml:28:        imu0_remove_gravitational_acceleration: true
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_interfaces.cpp:846:  // Slowly move the position, and hope that the differential position keeps up
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_interfaces.yaml:9:        sensor_timeout: 1000.0
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_interfaces.yaml:30:        odom0_relative: false
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_interfaces.yaml:37:        odom1_relative: false
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_interfaces.yaml:44:        odom2_relative: false
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_interfaces.yaml:84:        odom1_differential: true
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_interfaces.yaml:85:        pose1_differential: true
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_interfaces.yaml:86:        imu3_differential: true
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag1.yaml:8:        sensor_timeout: 0.1
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag1.yaml:28:        odom0_differential: false
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag1.yaml:29:        imu0_differential: false
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag1.yaml:30:        odom0_relative: false
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag1.yaml:31:        imu0_relative: false
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag1.yaml:32:        imu0_remove_gravitational_acceleration: true
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag1.yaml:34:        odom0_queue_size: 10
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_interfaces.yaml:6:        sensor_timeout: 1000.
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_interfaces.yaml:27:        odom0_relative: false
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_interfaces.yaml:34:        odom1_relative: false
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_interfaces.yaml:41:        odom2_relative: false
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_interfaces.yaml:82:        odom1_differential: true
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_interfaces.yaml:83:        pose1_differential: true
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_interfaces.yaml:84:        imu3_differential: true
+/opt/ros/humble/share/robot_localization/test/test_filter_base_diagnostics_timestamps.yaml:18:        odom0_relative: false
+/opt/ros/humble/share/robot_localization/test/test_ros_robot_localization_listener.yaml:4:    sensor_timeout: 0.1
+/opt/ros/humble/share/robot_localization/test/test_ros_robot_localization_listener.yaml:25:    odom1_differential: true
+/opt/ros/humble/share/robot_localization/test/test_ros_robot_localization_listener.yaml:26:    pose1_differential: true
+/opt/ros/humble/share/robot_localization/test/test_ros_robot_localization_listener.yaml:27:    imu3_differential: true
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag1.yaml:8:        sensor_timeout: 0.1
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag1.yaml:28:        odom0_differential: false
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag1.yaml:29:        imu0_differential: false
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag1.yaml:30:        odom0_relative: false
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag1.yaml:31:        imu0_relative: false
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag1.yaml:32:        imu0_remove_gravitational_acceleration: true
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag1.yaml:34:        odom0_queue_size: 10
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag2.yaml:8:        sensor_timeout: 0.1
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag2.yaml:20:        odom0_relative: false
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag2.yaml:26:        odom0_queue_size: 10
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_bag2.yaml:28:        imu0_remove_gravitational_acceleration: true
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag3.yaml:8:        sensor_timeout: 0.1
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag3.yaml:21:        odom0_relative: false
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag3.yaml:30:        odom0_differential: false
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag3.yaml:31:        imu0_differential: false
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag3.yaml:33:        odom0_queue_size: 10
+/opt/ros/humble/share/robot_localization/test/test_ukf_localization_node_bag3.yaml:35:        imu0_remove_gravitational_acceleration: true
+/opt/ros/humble/share/robot_localization/test/test_ekf_localization_node_interfaces.cpp:857:  // Slowly move the position, and hope that the differential position keeps up
+/opt/ros/humble/share/robot_localization/cmake/export_robot_localization__rosidl_typesupport_fastrtps_cExport.cmake:44:# Compute the installation prefix relative to this file.
+/opt/ros/humble/share/robot_localization/cmake/ament_cmake_export_libraries-extras.cmake:38:      # search for library target relative to this CMake file
+/opt/ros/humble/share/robot_localization/cmake/export_robot_localization__rosidl_generator_cppExport.cmake:44:# Compute the installation prefix relative to this file.
+/opt/ros/humble/share/robot_localization/cmake/export_robot_localization__rosidl_typesupport_fastrtps_cppExport.cmake:44:# Compute the installation prefix relative to this file.
+/opt/ros/humble/share/robot_localization/cmake/robot_localization__rosidl_typesupport_cExport.cmake:44:# Compute the installation prefix relative to this file.
+/opt/ros/humble/share/robot_localization/cmake/export_robot_localization__rosidl_generator_pyExport.cmake:44:# Compute the installation prefix relative to this file.
+/opt/ros/humble/share/robot_localization/cmake/export_robot_localization__rosidl_generator_cExport.cmake:44:# Compute the installation prefix relative to this file.
+/opt/ros/humble/share/robot_localization/cmake/robot_localization__rosidl_typesupport_introspection_cppExport.cmake:44:# Compute the installation prefix relative to this file.
+/opt/ros/humble/share/robot_localization/cmake/robot_localization__rosidl_typesupport_cppExport.cmake:44:# Compute the installation prefix relative to this file.
+/opt/ros/humble/share/robot_localization/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake:16:      # search for library target relative to this CMake file
+/opt/ros/humble/share/robot_localization/cmake/robot_localization__rosidl_typesupport_introspection_cExport.cmake:44:# Compute the installation prefix relative to this file.
+/opt/ros/humble/share/robot_localization/params/ekf.yaml:12:        sensor_timeout: 0.1
+/opt/ros/humble/share/robot_localization/params/ekf.yaml:96:        odom0_queue_size: 2
+/opt/ros/humble/share/robot_localization/params/ekf.yaml:107:# always feasible, and so we expose the differential parameter. When differential mode is enabled, all absolute pose
+/opt/ros/humble/share/robot_localization/params/ekf.yaml:109:# integrated as usual. NOTE: this only applies to sensors that provide pose measurements; setting differential to true
+/opt/ros/humble/share/robot_localization/params/ekf.yaml:111:        odom0_differential: false
+/opt/ros/humble/share/robot_localization/params/ekf.yaml:114:# for all future measurements. While you can achieve the same effect with the differential paremeter, the key
+/opt/ros/humble/share/robot_localization/params/ekf.yaml:115:# difference is that the relative parameter doesn't cause the measurement to be converted to a velocity before
+/opt/ros/humble/share/robot_localization/params/ekf.yaml:117:        odom0_relative: false
+/opt/ros/humble/share/robot_localization/params/ekf.yaml:135:        odom1_differential: false
+/opt/ros/humble/share/robot_localization/params/ekf.yaml:136:        odom1_relative: true
+/opt/ros/humble/share/robot_localization/params/ekf.yaml:137:        odom1_queue_size: 2
+/opt/ros/humble/share/robot_localization/params/ekf.yaml:147:        pose0_differential: true
+/opt/ros/humble/share/robot_localization/params/ekf.yaml:148:        pose0_relative: false
+/opt/ros/humble/share/robot_localization/params/ekf.yaml:170:        imu0_differential: false
+/opt/ros/humble/share/robot_localization/params/ekf.yaml:171:        imu0_relative: true
+/opt/ros/humble/share/robot_localization/params/ekf.yaml:179:        imu0_remove_gravitational_acceleration: true
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:6:    sensor_timeout: 0.1
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:24:    odom0_queue_size: 10
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:26:    odom0_differential: false
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:27:    odom0_relative: false
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:36:    imu0_differential: false
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:37:    imu0_relative: false
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:39:    imu0_remove_gravitational_acceleration: true
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:77:    sensor_timeout: 0.1
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:95:    odom0_queue_size: 10
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:97:    odom0_differential: false
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:98:    odom0_relative: false
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:106:    odom1_queue_size: 10
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:108:    odom1_differential: false
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:109:    odom1_relative: false
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:118:    imu0_differential: false
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:119:    imu0_relative: false
+/opt/ros/humble/share/robot_localization/params/dual_ekf_navsat_example.yaml:121:    imu0_remove_gravitational_acceleration: true
+/opt/ros/humble/share/robot_localization/params/ukf.yaml:12:        sensor_timeout: 0.1
+/opt/ros/humble/share/robot_localization/params/ukf.yaml:96:        odom0_queue_size: 2
+/opt/ros/humble/share/robot_localization/params/ukf.yaml:107:# always feasible, and so we expose the differential parameter. When differential mode is enabled, all absolute pose
+/opt/ros/humble/share/robot_localization/params/ukf.yaml:109:# integrated as usual. NOTE: this only applies to sensors that provide pose measurements; setting differential to true
+/opt/ros/humble/share/robot_localization/params/ukf.yaml:111:        odom0_differential: false
+/opt/ros/humble/share/robot_localization/params/ukf.yaml:114:# for all future measurements. While you can achieve the same effect with the differential paremeter, the key
+/opt/ros/humble/share/robot_localization/params/ukf.yaml:115:# difference is that the relative parameter doesn't cause the measurement to be converted to a velocity before
+/opt/ros/humble/share/robot_localization/params/ukf.yaml:117:        odom0_relative: false
+/opt/ros/humble/share/robot_localization/params/ukf.yaml:135:        odom1_differential: false
+/opt/ros/humble/share/robot_localization/params/ukf.yaml:136:        odom1_relative: true
+/opt/ros/humble/share/robot_localization/params/ukf.yaml:137:        odom1_queue_size: 2
+/opt/ros/humble/share/robot_localization/params/ukf.yaml:147:        pose0_differential: true
+/opt/ros/humble/share/robot_localization/params/ukf.yaml:148:        pose0_relative: false
+/opt/ros/humble/share/robot_localization/params/ukf.yaml:170:        imu0_differential: false
+/opt/ros/humble/share/robot_localization/params/ukf.yaml:171:        imu0_relative: true
+/opt/ros/humble/share/robot_localization/params/ukf.yaml:179:        imu0_remove_gravitational_acceleration: true

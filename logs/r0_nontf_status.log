@@ -1,0 +1,7 @@
+elapsed=36.323
+echo_readiness=0
+echo=2
+hz=2
+ekf=0
+sensors=0
+imu_link_present_in_frame_graph=False

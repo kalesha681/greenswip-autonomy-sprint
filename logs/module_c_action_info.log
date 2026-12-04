@@ -1,0 +1,4 @@
+Action: /follow_waypoints
+Action clients: 0
+Action servers: 1
+    /mock_nav2_server

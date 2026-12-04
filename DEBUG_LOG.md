@@ -1,0 +1,26 @@
+# Debug log
+
+## AI tools used + prompts
+
+- TODO (user): paste the AI tools and prompts used for the assignment. No prompt transcript was supplied for this section.
+
+## Mistakes, failed commands, and corrections
+
+- The initial pre-install EKF baseline failed because `robot_localization` was not installed. Exact output: `Package 'robot_localization' not found` ([before_ekf.log](./before_ekf.log), line 1). The package was installed and the valid as-is and remapped baselines were rerun; see [before_asis_ekf.log](./logs/before_asis_ekf.log), [before_asis_hz.txt](./logs/before_asis_hz.txt), [before_remap_ekf.log](./logs/before_remap_ekf.log), and [before_remap_hz.txt](./logs/before_remap_hz.txt).
+- The earlier recommendation to raise `sensor_timeout` from 0.01 to 0.1 to match the 20 Hz sensor interval was counterproductive for 30 Hz output. The r1/r2 bisect changed only that setting and measured 29.991647 Hz versus 20.045529 Hz; Humble's installed docs/source explain the timer prediction and repeated-stamp suppression. The final config restores 0.01, and the final launch measured 29.997500 Hz ([bisect_summary.md](./logs/bisect_summary.md), [humble_source_evidence.log](./logs/humble_source_evidence.log)).
+- The first frame-tree interpretation was incomplete. The raw `view_frames` result includes `base_link` with parent `base_footprint` ([INFO_DUMP.md](./INFO_DUMP.md), line 441); the corrected interpretation is recorded at lines 445–447, and the final full tree is in [after_final_view_frames.log](./logs/after_final_view_frames.log).
+- A metadata command used the old capitalization `Vision_control_starter.py` after the file had been renamed. Exact error: `stat: cannot statx 'Vision_control_starter.py': No such file or directory` ([mock_nav2_server_mtime.log](./logs/mock_nav2_server_mtime.log), line 5). The command then recorded the existing lowercase [vision_control_starter.py](./vision_control_starter.py) path.
+- The first orderly Module A launch exposed a duplicate `rclpy.shutdown()` during SIGINT cleanup, ending with `failed to shutdown: rcl_shutdown already called on the given context` ([after_module_a_clean_launch.log](./logs/after_module_a_clean_launch.log), lines 15–26). The provided [mock_sensors.py](./mock_sensors.py) was restored to match the original text in [INFO_DUMP.md](./INFO_DUMP.md); `launch/mock_sensors_runner.py` now disables the conflicting ROS signal handler and lets the original cleanup run. The final launch exited cleanly ([r6_launch.log](./logs/r6_launch.log)).
+- During the audit, an interrupted r6 attempt left one `static_transform_publisher` child running. A subsequent diagnostic labelled no-TF initially showed `imu_link` in its frame graph ([r0_clean_frames.log](./logs/r0_clean_frames.log)); the exact stale process was stopped. The verified no-TF run has no `imu_link` frame ([r0_nontf_frames.log](./logs/r0_nontf_frames.log)) and its measured rate/trajectory are used in [bisect_summary.md](./logs/bisect_summary.md). The earlier unverified r0 attempt with a 20.36 Hz reading is retained in `r0_hz.log`; it is not used to infer the TF effect.
+- One interim `r6` echo window was collected while the stale static transform was still running. It was repeated after checking that no static publisher was present; final r6 rates and steps are from [r6_hz.log](./logs/r6_hz.log) and [r6_echo.log](./logs/r6_echo.log).
+- The Module C launch was changed to run [mock_nav2_server_mt.py](./mock_nav2_server_mt.py), because the original server's blocking callback delayed cancellation. The measured comparison is in [module_c_timing_summary.log](./logs/module_c_timing_summary.log).
+- The original mock Nav2 server did not process cancellation during its blocking execute callback. The measured result and the separately tested concurrency alternative are documented in [module_c_timing_summary.log](./logs/module_c_timing_summary.log). The original server was left untouched.
+- TODO: audit any additional AI-generated claims or commands if the full prompt/transcript becomes available.
+
+## Verification method
+
+- Preserved raw ROS command output under `logs/`; `logs/bisect_summary.md` contains the exact baseline log contents, per-step EKF log, rate summaries, and all sampled x/y/yaw values.
+- Checked the EKF parameter values and node names, clean after-run warning summary, output frequency, transform frames, and steady-state odometry values using the corresponding `after_*` logs.
+- Observed `/cmd_vel` while exercising `/manual_override`, video end, and Ctrl-C. The captured watchdog delay and command ranges are in `logs/vision_behavior_metrics.log`; the Ctrl-C echo ends in a zero Twist in `logs/vision_ctrlc_status.log`.
+- Compared pause callback, server cancel, and task-result timestamps from the original and alternative mock Nav2 server logs; the measured deltas are in `logs/module_c_timing_summary.log`.
+- The directory now has a local Git repository and audit commit. Git history for the supplied files was unavailable before initialization, so whether `mock_nav2_server.py` had been modified before this task remains unverified. Its observed newer mtime is recorded in [mock_nav2_server_mtime.log](./logs/mock_nav2_server_mtime.log), but timestamps alone are not proof.

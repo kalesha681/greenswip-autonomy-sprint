@@ -1,0 +1,19 @@
+PYTHON OK mock_nav2_server.py
+PYTHON OK mock_nav2_server_mt.py
+PYTHON OK mock_sensors.py
+PYTHON OK nav2_commander_task.py
+PYTHON OK vision_control_starter.py
+PYTHON OK launch/mock_sensors_runner.py
+PYTHON OK launch/module_a.launch.py
+PYTHON OK launch/module_c.launch.py
+YAML OK logs/bisect_configs/r0.yaml
+YAML OK logs/bisect_configs/r1.yaml
+YAML OK logs/bisect_configs/r2.yaml
+YAML OK logs/bisect_configs/r3.yaml
+YAML OK logs/bisect_configs/r4.yaml
+YAML OK logs/bisect_configs/r5.yaml
+YAML OK logs/bisect_configs/r6.yaml
+YAML OK ekf_fixed.yaml
+FINAL CONFIG OK: timeout .01; yaw/ax disabled; redundant default-valued parameters omitted
+PROVIDED SENSOR SOURCE OK: exact INFO_DUMP copy
+BISect SUMMARY OK: seven rows and warning audit

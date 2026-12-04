@@ -1,0 +1,4 @@
+[INFO] [1796388367.459129162] [basic_navigator]: Following 3 goals....
+[WARN] [1796388371.798471533] [basic_navigator]: /pause_nav True received; cancelling mission
+[INFO] [1796388371.799555524] [basic_navigator]: Canceling current task.
+[INFO] [1796388375.014952606] [basic_navigator]: TaskResult: SUCCEEDED

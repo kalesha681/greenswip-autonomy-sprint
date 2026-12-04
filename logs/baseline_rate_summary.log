@@ -1,0 +1,6 @@
+before_asis_hz.txt: samples=12 mean=30.010917 Hz min=29.998000 Hz max=30.057000 Hz last=30.004000 Hz
+before_remap_hz.txt: samples=13 mean=30.001000 Hz min=29.998000 Hz max=30.007000 Hz last=29.998000 Hz
+after_hz.txt: samples=12 mean=20.040167 Hz min=19.997000 Hz max=20.307000 Hz last=20.000000 Hz
+before_asis_sensor_timeout.log: Double value is: 0.01
+before_remap_sensor_timeout.log: Double value is: 0.01
+after_final_sensor_timeout.log: Double value is: 0.1

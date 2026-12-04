@@ -1,0 +1,37 @@
+usage: ros2 launch [-h] [-n] [-d] [-p | -s] [-a]
+                   [--launch-prefix LAUNCH_PREFIX]
+                   [--launch-prefix-filter LAUNCH_PREFIX_FILTER]
+                   package_name [launch_file_name] [launch_arguments ...]
+
+Run a launch file
+
+positional arguments:
+  package_name          Name of the ROS package which contains the launch file
+  launch_file_name      Name of the launch file
+  launch_arguments      Arguments to the launch file; '<name>:=<value>' (for
+                        duplicates, last one wins)
+
+options:
+  -h, --help            show this help message and exit
+  -n, --noninteractive  Run the launch system non-interactively, with no
+                        terminal associated
+  -d, --debug           Put the launch system in debug mode, provides more
+                        verbose output.
+  -p, --print, --print-description
+                        Print the launch description to the console without
+                        launching it.
+  -s, --show-args, --show-arguments
+                        Show arguments that may be given to the launch file.
+  -a, --show-all-subprocesses-output
+                        Show all launched subprocesses' output by overriding
+                        their output configuration using the
+                        OVERRIDE_LAUNCH_PROCESS_OUTPUT envvar.
+  --launch-prefix LAUNCH_PREFIX
+                        Prefix command, which should go before all
+                        executables. Command must be wrapped in quotes if it
+                        contains spaces (e.g. --launch-prefix 'xterm -e gdb
+                        -ex run --args').
+  --launch-prefix-filter LAUNCH_PREFIX_FILTER
+                        Regex pattern for filtering which executables the
+                        --launch-prefix is applied to by matching the
+                        executable name.

@@ -1,0 +1,15 @@
+[INFO] [launch]: All log files can be found below /home/tobi/.ros/log/2026-12-04-19-05-35-453314-tobi-Acer-One-14-Z2-493-22762
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [22773]
+[INFO] [python3-2]: process started with pid [22775]
+[static_transform_publisher-1] [INFO] [1796391335.569100511] [static_transform_publisher_FZQrwdrgJ1zY93s8]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-1] from 'map' to 'odom'
+[python3-2] [INFO] [1796391336.185226420] [mock_nav2_server]: Active Planner: nav2_smac_planner/SmacPlannerHybrid
+[python3-2] [INFO] [1796391336.186257998] [mock_nav2_server]: Active Controller: nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[python3-2] [INFO] [1796391336.186938686] [mock_nav2_server]: Active Footprint: [[0.4, 0.3], [0.4, -0.3], [-0.4, -0.3], [-0.4, 0.3]]
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-1] [INFO] [1796391341.954468896] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [static_transform_publisher-1]: process has finished cleanly [pid 22773]
+[INFO] [python3-2]: process has finished cleanly [pid 22775]

@@ -1,0 +1,28 @@
+$ find installed plugin share/include paths
+/opt/ros/humble/share/nav2_smac_planner/cmake/nav2_smac_plannerConfig.cmake
+/opt/ros/humble/share/nav2_smac_planner/cmake/nav2_smac_plannerConfig-version.cmake
+/opt/ros/humble/share/nav2_smac_planner/smac_plugin_2d.xml
+/opt/ros/humble/share/nav2_smac_planner/smac_plugin_hybrid.xml
+/opt/ros/humble/share/nav2_smac_planner/smac_plugin_lattice.xml
+/opt/ros/humble/share/nav2_regulated_pure_pursuit_controller/cmake/nav2_regulated_pure_pursuit_controllerConfig-version.cmake
+/opt/ros/humble/share/nav2_regulated_pure_pursuit_controller/cmake/nav2_regulated_pure_pursuit_controllerConfig.cmake
+/opt/ros/humble/share/nav2_regulated_pure_pursuit_controller/nav2_regulated_pure_pursuit_controller.xml
+/opt/ros/humble/include/nav2_smac_planner/smac_planner_2d.hpp
+/opt/ros/humble/include/nav2_smac_planner/smac_planner_lattice.hpp
+/opt/ros/humble/include/nav2_smac_planner/smac_planner_hybrid.hpp
+/opt/ros/humble/include/nav2_regulated_pure_pursuit_controller/regulated_pure_pursuit_controller.hpp
+
+$ search installed plugin headers/docs
+/opt/ros/humble/include/nav2_regulated_pure_pursuit_controller/regulated_pure_pursuit_controller.hpp:223:   * @param lookahead_dist optimal lookahead distance
+/opt/ros/humble/include/nav2_regulated_pure_pursuit_controller/regulated_pure_pursuit_controller.hpp:249:   * @param lookahead_dist Optimal lookahead distance
+/opt/ros/humble/include/nav2_regulated_pure_pursuit_controller/regulated_pure_pursuit_controller.hpp:283:  double desired_linear_vel_, base_desired_linear_vel_;
+/opt/ros/humble/include/nav2_regulated_pure_pursuit_controller/regulated_pure_pursuit_controller.hpp:284:  double lookahead_dist_;
+/opt/ros/humble/include/nav2_regulated_pure_pursuit_controller/regulated_pure_pursuit_controller.hpp:286:  double max_lookahead_dist_;
+/opt/ros/humble/include/nav2_regulated_pure_pursuit_controller/regulated_pure_pursuit_controller.hpp:287:  double min_lookahead_dist_;
+/opt/ros/humble/include/nav2_regulated_pure_pursuit_controller/regulated_pure_pursuit_controller.hpp:289:  bool use_velocity_scaled_lookahead_dist_;
+/opt/ros/humble/include/nav2_regulated_pure_pursuit_controller/regulated_pure_pursuit_controller.hpp:301:  double regulated_linear_scaling_min_radius_;
+/opt/ros/humble/include/nav2_regulated_pure_pursuit_controller/regulated_pure_pursuit_controller.hpp:303:  bool use_rotate_to_heading_;
+/opt/ros/humble/include/nav2_smac_planner/smac_planner_2d.hpp:117:  std::string _motion_model_for_search;
+/opt/ros/humble/include/nav2_smac_planner/types.hpp:37:  float minimum_turning_radius;
+/opt/ros/humble/include/nav2_smac_planner/smac_planner_hybrid.hpp:118:  double _minimum_turning_radius_global_coords;
+/opt/ros/humble/include/nav2_smac_planner/smac_planner_hybrid.hpp:119:  std::string _motion_model_for_search;

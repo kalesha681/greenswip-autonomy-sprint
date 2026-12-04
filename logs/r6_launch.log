@@ -1,0 +1,15 @@
+[INFO] [launch]: All log files can be found below /home/tobi/.ros/log/2026-12-04-19-01-36-029099-tobi-Acer-One-14-Z2-493-22138
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [python3-1]: process started with pid [22147]
+[INFO] [static_transform_publisher-2]: process started with pid [22149]
+[INFO] [ekf_node-3]: process started with pid [22151]
+[static_transform_publisher-2] [INFO] [1796391096.128369623] [static_transform_publisher_SegUeJanbVLLUKqL]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('0.000000', '0.000000', '0.050000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-2] from 'base_link' to 'imu_link'
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-2] [INFO] [1796391123.277741995] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ekf_node-3] [INFO] [1796391123.278448512] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [static_transform_publisher-2]: process has finished cleanly [pid 22149]
+[INFO] [ekf_node-3]: process has finished cleanly [pid 22151]
+[INFO] [python3-1]: process has finished cleanly [pid 22147]

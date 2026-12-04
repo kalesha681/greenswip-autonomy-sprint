@@ -1,0 +1,37 @@
+[INFO] [launch]: All log files can be found below /home/tobi/.ros/log/2026-12-04-18-00-54-056591-tobi-Acer-One-14-Z2-493-13991
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [python3-1]: process started with pid [13993]
+[INFO] [static_transform_publisher-2]: process started with pid [13995]
+[INFO] [ekf_node-3]: process started with pid [13997]
+[static_transform_publisher-2] [INFO] [1796387454.187744053] [static_transform_publisher_KgMnrWXjniNzkuAy]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('0.000000', '0.000000', '0.050000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-2] from 'base_link' to 'imu_link'
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-2] [INFO] [1796387478.675298807] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[python3-1] Traceback (most recent call last):
+[python3-1]   File "/home/tobi/Documents/Greenswip_autonomy_sprint/mock_sensors.py", line 65, in <module>
+[python3-1]     main()
+[python3-1]   File "/home/tobi/Documents/Greenswip_autonomy_sprint/mock_sensors.py", line 59, in main
+[python3-1]     rclpy.spin(node)
+[python3-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[python3-1]     executor.spin_once()
+[python3-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 812, in spin_once
+[python3-1]     self._spin_once_impl(timeout_sec)
+[python3-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 801, in _spin_once_impl
+[python3-1]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[python3-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 784, in wait_for_ready_callbacks
+[python3-1]     return next(self._cb_iter)
+[python3-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 604, in _wait_for_ready_callbacks
+[python3-1]     with ExitStack() as context_stack:
+[python3-1]   File "/usr/lib/python3.10/contextlib.py", line 576, in __exit__
+[ekf_node-3] [INFO] [1796387478.677898242] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[python3-1]     raise exc_details[1]
+[python3-1]   File "/usr/lib/python3.10/contextlib.py", line 561, in __exit__
+[python3-1]     if cb(*exc_details):
+[python3-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/qos_event.py", line 123, in __exit__
+[python3-1]     self.__event.__exit__(t, v, tb)
+[python3-1] KeyboardInterrupt
+[ERROR] [python3-1]: process has died [pid 13993, exit code -2, cmd 'python3 /home/tobi/Documents/Greenswip_autonomy_sprint/mock_sensors.py'].
+[INFO] [static_transform_publisher-2]: process has finished cleanly [pid 13995]
+[INFO] [ekf_node-3]: process has finished cleanly [pid 13997]

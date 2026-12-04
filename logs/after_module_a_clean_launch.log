@@ -1,0 +1,29 @@
+[INFO] [launch]: All log files can be found below /home/tobi/.ros/log/2026-12-04-18-03-19-397394-tobi-Acer-One-14-Z2-493-14347
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [python3-1]: process started with pid [14348]
+[INFO] [static_transform_publisher-2]: process started with pid [14350]
+[INFO] [ekf_node-3]: process started with pid [14352]
+[static_transform_publisher-2] [INFO] [1796387599.510368727] [static_transform_publisher_IxDhiI2B0pA90TM0]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('0.000000', '0.000000', '0.050000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-2] from 'base_link' to 'imu_link'
+[INFO] [ekf_node-3]: sending signal 'SIGINT' to process[ekf_node-3]
+[INFO] [static_transform_publisher-2]: sending signal 'SIGINT' to process[static_transform_publisher-2]
+[INFO] [python3-1]: sending signal 'SIGINT' to process[python3-1]
+[ekf_node-3] [INFO] [1796387621.479025722] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-2] [INFO] [1796387621.480092271] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[python3-1] Traceback (most recent call last):
+[python3-1]   File "/home/tobi/Documents/Greenswip_autonomy_sprint/mock_sensors.py", line 69, in <module>
+[python3-1]     main()
+[python3-1]   File "/home/tobi/Documents/Greenswip_autonomy_sprint/mock_sensors.py", line 65, in main
+[python3-1]     rclpy.shutdown()
+[python3-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+[python3-1]     _shutdown(context=context)
+[python3-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+[python3-1]     return context.shutdown()
+[python3-1]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+[python3-1]     self.__context.shutdown()
+[python3-1] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+[INFO] [static_transform_publisher-2]: process has finished cleanly [pid 14350]
+[INFO] [ekf_node-3]: process has finished cleanly [pid 14352]
+[ERROR] [python3-1]: process has died [pid 14348, exit code 1, cmd 'python3 /home/tobi/Documents/Greenswip_autonomy_sprint/mock_sensors.py'].

@@ -1,0 +1,5 @@
+node exit=0 before_signal=None
+observer exit=-15
+echo exit=124
+override true: start=2294.684035799 end=2296.470927626 elapsed=1.786892s exit=0 log=manual_override_true.log
+override false: start=2298.472762136 end=2302.494383002 elapsed=4.021621s exit=0 log=manual_override_false.log

@@ -1,0 +1,5 @@
+node_exit=0
+echo_exit=124
+sigint_monotonic=2449.808067476
+echo_lines=22
+echo_last_line=0.0,0.0,0.0,0.0,0.0,0.0

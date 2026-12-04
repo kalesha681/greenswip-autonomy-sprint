@@ -1,0 +1,33 @@
+WARNING: topic [/odometry/filtered] does not appear to be published yet
+average rate: 20.054
+	min: 0.032s max: 0.068s std dev: 0.01642s window: 22
+average rate: 20.013
+	min: 0.032s max: 0.069s std dev: 0.01652s window: 42
+average rate: 20.126
+	min: 0.031s max: 0.069s std dev: 0.01667s window: 63
+average rate: 20.015
+	min: 0.031s max: 0.069s std dev: 0.01668s window: 84
+average rate: 20.011
+	min: 0.031s max: 0.069s std dev: 0.01667s window: 104
+average rate: 20.065
+	min: 0.031s max: 0.069s std dev: 0.01668s window: 125
+average rate: 20.049
+	min: 0.031s max: 0.069s std dev: 0.01668s window: 145
+average rate: 20.008
+	min: 0.029s max: 0.069s std dev: 0.01669s window: 166
+average rate: 20.007
+	min: 0.029s max: 0.069s std dev: 0.01668s window: 186
+average rate: 20.006
+	min: 0.029s max: 0.069s std dev: 0.01668s window: 206
+average rate: 20.035
+	min: 0.029s max: 0.069s std dev: 0.01668s window: 227
+average rate: 20.005
+	min: 0.029s max: 0.069s std dev: 0.01667s window: 248
+average rate: 20.005
+	min: 0.029s max: 0.069s std dev: 0.01667s window: 268
+average rate: 20.004
+	min: 0.029s max: 0.069s std dev: 0.01666s window: 288
+average rate: 20.026
+	min: 0.029s max: 0.069s std dev: 0.01667s window: 309
+average rate: 20.004
+	min: 0.029s max: 0.069s std dev: 0.01667s window: 330

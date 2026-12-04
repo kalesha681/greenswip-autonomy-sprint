@@ -1,0 +1,16 @@
+[INFO] [launch]: All log files can be found below /home/tobi/.ros/log/2026-12-04-18-15-55-790330-tobi-Acer-One-14-Z2-493-16226
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [16227]
+[INFO] [python3-2]: process started with pid [16229]
+[static_transform_publisher-1] [INFO] [1796388355.894399623] [static_transform_publisher_nmRbZxuaqAxNb7Lt]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-1] from 'map' to 'odom'
+[python3-2] [INFO] [1796388356.538537979] [mock_nav2_server]: Active Planner: nav2_smac_planner/SmacPlannerHybrid
+[python3-2] [INFO] [1796388356.539309809] [mock_nav2_server]: Active Controller: nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[python3-2] [INFO] [1796388356.540072693] [mock_nav2_server]: Active Footprint: [[0.4, 0.3], [0.4, -0.3], [-0.4, -0.3], [-0.4, 0.3]]
+[python3-2] [INFO] [1796388367.464101069] [mock_nav2_server]: Accepted 3 waypoints.
+[python3-2] [INFO] [1796388369.981126328] [mock_nav2_server]: Reached waypoint 1
+[python3-2] [INFO] [1796388372.495020594] [mock_nav2_server]: Reached waypoint 2
+[python3-2] [INFO] [1796388375.008820365] [mock_nav2_server]: Reached waypoint 3
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)

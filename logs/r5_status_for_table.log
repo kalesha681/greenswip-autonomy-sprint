@@ -1,0 +1,9 @@
+tag=r5
+elapsed_wall_seconds=26.436
+echo_exit=2
+echo_capture_seconds=4.217
+echo_bytes=147023
+hz_exit=2
+ekf_exit=0
+tf_exit=0
+sensor_exit=0

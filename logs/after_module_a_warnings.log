@@ -1,0 +1,2 @@
+      1 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+      1 [ERROR] [python3-1]: process has died [pid 13993, exit code -2, cmd 'python3 /home/tobi/Documents/Greenswip_autonomy_sprint/mock_sensors.py'].

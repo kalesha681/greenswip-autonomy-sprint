@@ -1,0 +1,10 @@
+cmd_vel_events=475
+true_window_events=54 zero_events=10
+false_window_events=121 zero_events=112
+between_pub_processes_events=114 all_zero=False
+first_nonzero_after_false_cli_return=(2302.512419483, 0.1, -0.8)
+zero_run start=2296.179485 end=2302.178572 count=182 duration=5.999s
+zero_run start=2308.090268 end=2310.190641 count=44 duration=2.100s
+watchdog_first_zero_minus_last_nonzero=0.445s
+video_command_linear_range=0.000..0.500
+video_command_angular_range=-0.800..0.567868321

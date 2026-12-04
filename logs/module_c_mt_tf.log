@@ -1,0 +1,5 @@
+[INFO] [1796388505.410227305] [static_transform_publisher_N3DWd56fxEflype6]: Spinning until stopped - publishing transform
+translation: ('0.000000', '0.000000', '0.000000')
+rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+from 'map' to 'odom'
+[INFO] [1796388550.289240120] [rclcpp]: signal_handler(SIGINT/SIGTERM)

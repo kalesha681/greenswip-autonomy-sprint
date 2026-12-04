@@ -1,0 +1,17 @@
+[INFO] [launch]: All log files can be found below /home/tobi/.ros/log/2026-12-04-18-04-10-881565-tobi-Acer-One-14-Z2-493-14556
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [python3-1]: process started with pid [14558]
+[INFO] [static_transform_publisher-2]: process started with pid [14560]
+[INFO] [ekf_node-3]: process started with pid [14562]
+[static_transform_publisher-2] [INFO] [1796387651.016361339] [static_transform_publisher_qgQAKaXXKUWznyHr]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('0.000000', '0.000000', '0.050000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-2] from 'base_link' to 'imu_link'
+[INFO] [ekf_node-3]: sending signal 'SIGINT' to process[ekf_node-3]
+[INFO] [static_transform_publisher-2]: sending signal 'SIGINT' to process[static_transform_publisher-2]
+[INFO] [python3-1]: sending signal 'SIGINT' to process[python3-1]
+[ekf_node-3] [INFO] [1796387672.973715554] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-2] [INFO] [1796387672.975349837] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [ekf_node-3]: process has finished cleanly [pid 14562]
+[INFO] [static_transform_publisher-2]: process has finished cleanly [pid 14560]
+[INFO] [python3-1]: process has finished cleanly [pid 14558]

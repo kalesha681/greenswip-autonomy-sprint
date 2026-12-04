@@ -1,0 +1,6 @@
+launch exit=124
+node list exit=0
+param query exit=0
+hz exit=124 log=after_hz.txt
+echo exit=124 log=after_odometry_echo.log
+frames exit=0 log=after_view_frames.log

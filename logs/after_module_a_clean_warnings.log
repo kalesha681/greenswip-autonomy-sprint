@@ -1,0 +1,2 @@
+      1 [python3-1] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+      1 [ERROR] [python3-1]: process has died [pid 14348, exit code 1, cmd 'python3 /home/tobi/Documents/Greenswip_autonomy_sprint/mock_sensors.py'].

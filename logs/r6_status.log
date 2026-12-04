@@ -1,0 +1,8 @@
+tag=r6_final
+launch_command=python3 launch/module_a.launch.py
+elapsed_wall_seconds=28.823
+echo_readiness_exit=0
+echo_process_seconds=7.2
+echo_exit=2
+hz_exit=2
+launch_exit=0

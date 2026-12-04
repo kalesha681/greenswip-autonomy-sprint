@@ -1,0 +1,5 @@
+[INFO] [1796389903.730609039] [static_transform_publisher_VJjyfy4nZzYjPbSJ]: Spinning until stopped - publishing transform
+translation: ('0.000000', '0.000000', '0.050000')
+rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+from 'base_link' to 'imu_link'
+[INFO] [1796389912.547605205] [rclcpp]: signal_handler(SIGINT/SIGTERM)

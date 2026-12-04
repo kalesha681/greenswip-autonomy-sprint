@@ -1,0 +1,28 @@
+ekf_filter_node:
+  ros__parameters:
+    frequency: 30.0
+    # r2 -> r6 in logs/bisect_summary.md: 0.01 preserves 30 Hz; 0.1 yielded 20 Hz.
+    sensor_timeout: 0.01
+    two_d_mode: true
+    publish_tf: true
+
+    map_frame: map
+    odom_frame: odom
+    base_link_frame: base_footprint
+    world_frame: odom
+
+    odom0: /wheel/odom
+    # r2 -> r3 in logs/bisect_summary.md: rejecting constant pose yaw lets measured yaw advance smoothly.
+    odom0_config: [true,  true,  false,
+                   false, false, false,
+                   true,  true,  false,
+                   false, false, true,
+                   false, false, false]
+
+    imu0: /imu/data
+    # r3 -> r4 in logs/bisect_summary.md: removes spurious x/y drift from mock ax input.
+    imu0_config: [false, false, false,
+                  false, false, false,
+                  false, false, false,
+                  false, false, true,
+                  false, false, false]

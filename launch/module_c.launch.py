@@ -1,11 +1,12 @@
 from pathlib import Path
 import sys
 
-from launch import LaunchDescription, LaunchService
+from launch import LaunchDescription
 from launch.actions import DeclareLaunchArgument, ExecuteProcess
 from launch.conditions import IfCondition
 from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
+from ros2launch.api import launch_a_launch_file
 
 
 def generate_launch_description():
@@ -40,6 +41,7 @@ def generate_launch_description():
 
 
 if __name__ == '__main__':
-    launch_service = LaunchService(argv=sys.argv[1:])
-    launch_service.include_launch_description(generate_launch_description())
-    raise SystemExit(launch_service.run())
+    raise SystemExit(launch_a_launch_file(
+        launch_file_path=str(Path(__file__).resolve()),
+        launch_file_arguments=sys.argv[1:],
+    ))

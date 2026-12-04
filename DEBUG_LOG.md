@@ -2,7 +2,10 @@
 
 ## AI tools used + prompts
 
-- TODO (user): paste the AI tools and prompts used for the assignment. No prompt transcript was supplied for this section.
+- Tools: Claude (claude.ai chat) for planning, diagnosis, and the step-by-step guidance; a VS Code coding agent for running commands, editing files, and capturing logs.
+- Prompt 1 (Claude): I attached the assignment PDF with the message "Got This Assignment". Claude replied with a plan and asked for the provided files.
+- Prompt 2 (Claude): "Give a prompt to my VS Code agent that will fetch the info you need". Claude wrote a read-only recon prompt (environment checks, full file contents, and a Module A baseline run with `ros2 topic hz`), which I pasted into the VS Code agent. Its output is in INFO_DUMP.md.
+- Later prompts (Claude and the VS Code agent): I asked for fixes for Modules A, B and C, the bisect tests, the launch helpers, and the final submission steps. Their results are in `logs/`. I reviewed and re-ran the measurements rather than accepting the output as-is.
 
 ## Mistakes, failed commands, and corrections
 
@@ -15,6 +18,9 @@
 - One interim `r6` echo window was collected while the stale static transform was still running. It was repeated after checking that no static publisher was present; final r6 rates and steps are from [r6_hz.log](./logs/r6_hz.log) and [r6_echo.log](./logs/r6_echo.log).
 - The Module C launch was changed to run [mock_nav2_server_mt.py](./mock_nav2_server_mt.py), because the original server's blocking callback delayed cancellation. The measured comparison is in [module_c_timing_summary.log](./logs/module_c_timing_summary.log).
 - The original mock Nav2 server did not process cancellation during its blocking execute callback. The measured result and the separately tested concurrency alternative are documented in [module_c_timing_summary.log](./logs/module_c_timing_summary.log). The original server was left untouched.
+- Claude's first plan listed generic EKF culprits (frame-name mismatches, publish_tf, low frequency, zero covariances). The provided files showed none of these were the issue.
+- Claude's recon prompt ran the EKF baseline without first checking that robot_localization was installed, so the first before_ekf.log was invalid ("Package 'robot_localization' not found").
+- Claude suggested a node-name mismatch (ekf_filter_node vs default node name) as a probable cause. Logs showed the as-is run already loaded the params, so that was wrong (remap was not needed).
 - TODO: audit any additional AI-generated claims or commands if the full prompt/transcript becomes available.
 
 ## Verification method

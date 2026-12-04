@@ -138,4 +138,4 @@ Raw command outputs and measurements are retained in [logs/](./logs/), including
 
 ## Repository status
 
-Git history/diff for the provided files cannot establish their provenance; the directory was initialized and the audit artifacts committed locally. No push was performed. `mock_nav2_server.py` has a newer observed modification time than the provided sibling files, but timestamps alone do not establish whether it was modified.
+Git history/diff for the provided files cannot establish their provenance; the directory was initialized and the audit artifacts committed locally and pushed to GitHub. `mock_nav2_server.py` has a newer observed modification time than the provided sibling files, but timestamps alone do not establish whether it was modified.
